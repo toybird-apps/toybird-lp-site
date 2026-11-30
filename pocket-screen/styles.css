@@ -57,3 +57,22 @@
 @media(max-width:360px){.product-hunt-badge{gap:8px;padding-left:9px}.product-hunt-logo{flex-basis:38px;width:38px;height:38px;font-size:22px}.product-hunt-copy strong{font-size:13px}.product-hunt-award{width:38px;height:42px}}
 
 @media(prefers-reduced-motion:reduce){.product-hunt-badge{transition:none}}
+
+/* AI Monitor (Pocket Screen LP, JA and EN). */
+.ps-ai-jump{display:inline-block;font-size:.875rem;text-underline-offset:.24em;padding:.5rem 0}
+.ps-ai-jump:hover,.ps-ai-actions .text-link:hover{text-decoration:underline}
+.hero-actions .ps-ai-jump{margin-inline-start:16px;vertical-align:top;margin-top:10px}
+.ps-ai-monitor{background:#fff;scroll-margin-top:80px}
+.ps-ai-layout{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);grid-template-areas:"copy media" "actions media";column-gap:clamp(28px,5vw,70px);row-gap:24px;align-items:center}
+.ps-ai-copy{grid-area:copy;align-self:end}
+.ps-ai-monitor h2{font-size:clamp(30px,3.6vw,50px);margin-bottom:18px;text-wrap:balance}
+.ps-ai-description{margin:0;color:var(--muted);font-size:17px}
+.ps-ai-media{grid-area:media;margin:0;min-width:0}
+.ps-ai-media img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 48px rgba(31,68,117,.12)}
+.ps-ai-actions{grid-area:actions;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;align-self:start}
+.ps-ai-actions .button{padding:12px 16px;font-size:15px;text-align:center}
+.ps-ai-actions .text-link{font-size:14px;padding:8px 0}
+.ps-ai-jump:focus-visible,.ps-ai-actions a:focus-visible{outline:3px solid #1a63ef;outline-offset:4px}
+@media(max-width:900px){.ps-ai-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "media" "actions"}}
+@media(max-width:600px){.ps-ai-monitor{scroll-margin-top:68px}.ps-ai-monitor h2{font-size:32px}.ps-ai-media img{border-radius:15px}.hero-actions .ps-ai-jump{margin-inline-start:12px}}
+@media(max-width:380px){.hero-actions .ps-ai-jump{display:block;width:max-content;margin:0}}
