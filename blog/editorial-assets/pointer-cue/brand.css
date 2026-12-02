@@ -78,3 +78,7 @@
 
 .pc-page:not([data-article-id="screenbrush-pointer-cue"]) .article-content>p:first-of-type{font-size:18px;color:#3f4b42}
 @media(max-width:820px){.pc-page:not([data-article-id="screenbrush-pointer-cue"]) .article-content>p:first-of-type{font-size:17px}}
+
+/* Keep both comparison names prominent without overflowing the narrow hero column. */
+.pc-page .pc-hero-comparison .pc-title-main{font-size:clamp(28px,3.05vw,43px);line-height:1.35;letter-spacing:-.045em;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:700px){.pc-page .pc-hero-comparison .pc-title-main{font-size:clamp(24px,6.4vw,39px);line-height:1.4}}
