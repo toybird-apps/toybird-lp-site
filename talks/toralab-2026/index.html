@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Toybird Labsの登壇用自己紹介スライドのプレビュー">
+<title>飯野昌紀 / Toybird Labs</title>
+<style>
+:root{color-scheme:dark;--paper:#101c27;--ink:#f6fafb;--soft:#bdcdda;--mint:#b6f6d3;--line:#334653;--frame:#0a1119}
+*{box-sizing:border-box}body{margin:0;background:var(--frame);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans",Meiryo,sans-serif;min-height:100svh;display:grid;place-items:center}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+.slide{width:min(100%,177.777svh);aspect-ratio:16/9;container-type:inline-size;background:radial-gradient(ellipse at 82% 16%,#244539 0,transparent 50%),linear-gradient(136deg,#172a3b,#101c27 64%);position:relative;overflow:hidden}
+.inside{height:100%;display:grid;grid-template-rows:auto 1fr auto;gap:2.5cqw;padding:4.4cqw 5.2cqw 3.55cqw}
+.top,.bottom{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
+.brand{display:flex;align-items:center;gap:1.05cqw;font-size:1.43cqw;font-weight:680;letter-spacing:.05em}
+.mark{display:grid;place-items:center;width:2.9cqw;height:2.9cqw;background:var(--mint);color:#10271f;border-radius:.72cqw;font-size:1.48cqw;font-weight:850;letter-spacing:-.12em;padding-right:.13cqw}
+.label{font-size:1cqw;line-height:1.3;letter-spacing:.13em;text-transform:uppercase;color:var(--mint);font-weight:720}
+button{color:var(--ink);background:#1b2a34;border:1px solid #536a77;padding:.62em .9em;font:inherit;font-size:1.03cqw;border-radius:.55em;cursor:pointer}
+.content{display:grid;grid-template-columns:.86fr 1.14fr;align-items:center;gap:4.2cqw;min-height:0}
+h1{font-size:6.1cqw;letter-spacing:.015em;line-height:1.04;margin:.19em 0 .22em;font-weight:770;white-space:nowrap}
+.lead{font-size:1.72cqw;color:var(--soft);line-height:1.72;margin:0;letter-spacing:.015em}
+.apps{display:grid;gap:1.0cqw;margin-top:2.2cqw}.app{display:flex;align-items:center;gap:1cqw;min-width:0}.sig{width:2.65cqw;height:2.65cqw;flex:none;display:grid;place-items:center;background:#253a50;color:#c2e2ff;border:1px solid #426080;border-radius:.58cqw;font-size:1.3cqw;font-weight:740}.app:nth-child(2) .sig{background:#332938;color:#ffbfc6;border-color:#684754}.app strong{font-size:1.31cqw;margin-right:.45em}.app span:last-child{font-size:1.16cqw;color:var(--soft)}
+.feature{min-width:0;margin:0}.visual{border:1px solid #526e70;border-radius:1.25cqw;overflow:hidden;background:#162327;box-shadow:0 1cqw 3cqw #071016a8;aspect-ratio:1.61;display:grid;place-items:center}.visual img{width:100%;height:100%;object-fit:contain;display:block}
+figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45cqw .8cqw;margin-top:1.25cqw;font-size:1.21cqw;color:var(--soft)}figcaption strong{font-size:1.83cqw;color:var(--ink)}
+.bottom{border-top:1px solid var(--line);padding-top:1.85cqw}.awards{display:flex;gap:.8cqw;flex-wrap:wrap;align-items:center}.award{display:grid;gap:.27cqw;border:1px solid #53666b;border-radius:.68cqw;background:#192b34;padding:.66cqw .9cqw;line-height:1.18}.award strong{font-size:1.16cqw}.award span{font-size:.92cqw;color:var(--soft)}.award b{color:#ffc5a4}.share{display:flex;align-items:center;gap:.8cqw;text-align:right;flex:none}.share small{display:block;color:var(--soft);font-size:.95cqw}.share strong{font-size:1.16cqw}.share img{width:4.6cqw;height:4.6cqw;display:block;background:white;border-radius:.31cqw}
+:fullscreen .slide{margin:auto}:fullscreen button{visibility:hidden}
+@media(max-width:700px) and (orientation:portrait){body{display:block}.slide{width:100%;min-height:100svh;aspect-ratio:auto}.inside{padding:7cqw 6cqw;gap:7cqw}.top,.bottom{gap:3cqw}.brand{font-size:3.3cqw;gap:2.2cqw}.mark{width:7cqw;height:7cqw;font-size:3.65cqw;border-radius:1.6cqw}.label{font-size:2.55cqw}h1{font-size:12cqw}.lead{font-size:4.3cqw}.content{grid-template-columns:1fr;gap:6cqw}.apps{margin-top:4cqw;gap:2.8cqw}.app{gap:2.6cqw}.sig{width:6.5cqw;height:6.5cqw;font-size:3.1cqw;border-radius:1.45cqw}.app strong,.app span:last-child{font-size:3.3cqw}.visual{border-radius:3cqw}figcaption{margin-top:2.5cqw;gap:1.6cqw;font-size:3.2cqw}figcaption strong{font-size:4.2cqw}.bottom{padding-top:4cqw;align-items:flex-start;flex-wrap:wrap}.awards{gap:1.5cqw}.award{border-radius:1.55cqw;padding:1.7cqw 2cqw;gap:1cqw}.award strong,.share strong{font-size:3cqw}.award span,.share small{font-size:2.6cqw}.share{gap:2.4cqw}.share img{width:12cqw;height:12cqw;border-radius:.8cqw}button{display:none}}
+@media print{@page{size:landscape;margin:0}body{min-height:auto}.slide{width:100%;aspect-ratio:16/9;print-color-adjust:exact;-webkit-print-color-adjust:exact}button{display:none}}
+</style>
+</head>
+<body>
+<main class="slide" aria-labelledby="speaker">
+<div class="inside">
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">tb</span>Toybird Labs</div><button id="full" type="button" hidden>全画面で表示</button></header>
+<section class="content" aria-label="自己紹介とアプリ">
+<div>
+<div class="label">自己紹介 / プレビュー</div>
+<h1 id="speaker">飯野 昌紀</h1>
+<p class="lead">MacとiPhoneで、仕事や日常の<br>小さな不便を減らすアプリを作っています。</p>
+<div class="apps">
+<div class="app"><span class="sig" aria-hidden="true">◎</span><span><strong>Pointer Cue</strong><span>画面共有で注目点を伝える</span></span></div>
+<div class="app"><span class="sig" aria-hidden="true">▤</span><span><strong>AI赤シート</strong><span>手元の写真・PDFで暗記</span></span></div>
+</div>
+</div>
+<figure class="feature">
+<a class="visual" href="https://lp.toybird.com/pocket-screen/#ai-monitor"><img src="/pocket-screen/assets/ai-monitor-team-chat.webp" alt="Pocket Screenの公式紹介画像。チームチャットの横にAIの作業状況を小窓で表示。" fetchpriority="high"></a>
+<figcaption><strong>Pocket Screen</strong><span>AIの作業をMacの小窓で見守る（利用イメージ）</span></figcaption>
+</figure>
+</section>
+<footer class="bottom">
+<div class="awards" aria-label="アプリの掲載実績">
+<a class="award" href="https://www.producthunt.com/products/toybird-labs/awards"><strong>Product Hunt <b>Daily #4</b></strong><span>Pocket Screen</span></a>
+<a class="award" href="https://kittylaunch.com/p/pocket-screen"><strong>KittyLaunch <b>Weekly #2</b></strong><span>Pocket Screen</span></a>
+</div>
+<a class="share" href="https://labs.toybird.com/"><span><small>アプリ一覧</small><strong>labs.toybird.com</strong></span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMyAzMyIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTAgMGgzM3YzM0gweiIvPjxwYXRoIGZpbGw9ImJsYWNrIiBkPSJNNCA0aDF2MWgtMXpNNSA0aDF2MWgtMXpNNiA0aDF2MWgtMXpNNyA0aDF2MWgtMXpNOCA0aDF2MWgtMXpNOSA0aDF2MWgtMXpNMTAgNGgxdjFoLTF6TTEyIDRoMXYxaC0xek0xNCA0aDF2MWgtMXpNMTggNGgxdjFoLTF6TTE5IDRoMXYxaC0xek0yMCA0aDF2MWgtMXpNMjIgNGgxdjFoLTF6TTIzIDRoMXYxaC0xek0yNCA0aDF2MWgtMXpNMjUgNGgxdjFoLTF6TTI2IDRoMXYxaC0xek0yNyA0aDF2MWgtMXpNMjggNGgxdjFoLTF6TTQgNWgxdjFoLTF6TTEwIDVoMXYxaC0xek0xMyA1aDF2MWgtMXpNMTYgNWgxdjFoLTF6TTE3IDVoMXYxaC0xek0xOCA1aDF2MWgtMXpNMjIgNWgxdjFoLTF6TTI4IDVoMXYxaC0xek00IDZoMXYxaC0xek02IDZoMXYxaC0xek03IDZoMXYxaC0xek04IDZoMXYxaC0xek0xMCA2aDF2MWgtMXpNMTMgNmgxdjFoLTF6TTE0IDZoMXYxaC0xek0xNSA2aDF2MWgtMXpNMTYgNmgxdjFoLTF6TTE4IDZoMXYxaC0xek0yMCA2aDF2MWgtMXpNMjIgNmgxdjFoLTF6TTI0IDZoMXYxaC0xek0yNSA2aDF2MWgtMXpNMjYgNmgxdjFoLTF6TTI4IDZoMXYxaC0xek00IDdoMXYxaC0xek02IDdoMXYxaC0xek03IDdoMXYxaC0xek04IDdoMXYxaC0xek0xMCA3aDF2MWgtMXpNMTIgN2gxdjFoLTF6TTEzIDdoMXYxaC0xek0xNyA3aDF2MWgtMXpNMTggN2gxdjFoLTF6TTE5IDdoMXYxaC0xek0yMCA3aDF2MWgtMXpNMjIgN2gxdjFoLTF6TTI0IDdoMXYxaC0xek0yNSA3aDF2MWgtMXpNMjYgN2gxdjFoLTF6TTI4IDdoMXYxaC0xek00IDhoMXYxaC0xek02IDhoMXYxaC0xek03IDhoMXYxaC0xek04IDhoMXYxaC0xek0xMCA4aDF2MWgtMXpNMTIgOGgxdjFoLTF6TTEzIDhoMXYxaC0xek0xNiA4aDF2MWgtMXpNMTcgOGgxdjFoLTF6TTE5IDhoMXYxaC0xek0yMCA4aDF2MWgtMXpNMjIgOGgxdjFoLTF6TTI0IDhoMXYxaC0xek0yNSA4aDF2MWgtMXpNMjYgOGgxdjFoLTF6TTI4IDhoMXYxaC0xek00IDloMXYxaC0xek0xMCA5aDF2MWgtMXpNMTIgOWgxdjFoLTF6TTE0IDloMXYxaC0xek0xNSA5aDF2MWgtMXpNMTYgOWgxdjFoLTF6TTE4IDloMXYxaC0xek0yMCA5aDF2MWgtMXpNMjIgOWgxdjFoLTF6TTI4IDloMXYxaC0xek00IDEwaDF2MWgtMXpNNSAxMGgxdjFoLTF6TTYgMTBoMXYxaC0xek03IDEwaDF2MWgtMXpNOCAxMGgxdjFoLTF6TTkgMTBoMXYxaC0xek0xMCAxMGgxdjFoLTF6TTEyIDEwaDF2MWgtMXpNMTQgMTBoMXYxaC0xek0xNiAxMGgxdjFoLTF6TTE4IDEwaDF2MWgtMXpNMjAgMTBoMXYxaC0xek0yMiAxMGgxdjFoLTF6TTIzIDEwaDF2MWgtMXpNMjQgMTBoMXYxaC0xek0yNSAxMGgxdjFoLTF6TTI2IDEwaDF2MWgtMXpNMjcgMTBoMXYxaC0xek0yOCAxMGgxdjFoLTF6TTEyIDExaDF2MWgtMXpNMTMgMTFoMXYxaC0xek0xNCAxMWgxdjFoLTF6TTE2IDExaDF2MWgtMXpNMTkgMTFoMXYxaC0xek0yMCAxMWgxdjFoLTF6TTQgMTJoMXYxaC0xek04IDEyaDF2MWgtMXpNMTAgMTJoMXYxaC0xek0xMSAxMmgxdjFoLTF6TTEyIDEyaDF2MWgtMXpNMTMgMTJoMXYxaC0xek0xNCAxMmgxdjFoLTF6TTE1IDEyaDF2MWgtMXpNMTkgMTJoMXYxaC0xek0yMCAxMmgxdjFoLTF6TTIxIDEyaDF2MWgtMXpNMjIgMTJoMXYxaC0xek0yMyAxMmgxdjFoLTF6TTI0IDEyaDF2MWgtMXpNMjUgMTJoMXYxaC0xek0yOCAxMmgxdjFoLTF6TTQgMTNoMXYxaC0xek01IDEzaDF2MWgtMXpNNiAxM2gxdjFoLTF6TTcgMTNoMXYxaC0xek04IDEzaDF2MWgtMXpNOSAxM2gxdjFoLTF6TTExIDEzaDF2MWgtMXpNMTIgMTNoMXYxaC0xek0xMyAxM2gxdjFoLTF6TTE2IDEzaDF2MWgtMXpNMTcgMTNoMXYxaC0xek0xOCAxM2gxdjFoLTF6TTE5IDEzaDF2MWgtMXpNMjAgMTNoMXYxaC0xek0yNCAxM2gxdjFoLTF6TTI1IDEzaDF2MWgtMXpNMjcgMTNoMXYxaC0xek00IDE0aDF2MWgtMXpNNyAxNGgxdjFoLTF6TTggMTRoMXYxaC0xek05IDE0aDF2MWgtMXpNMTAgMTRoMXYxaC0xek0xMSAxNGgxdjFoLTF6TTEyIDE0aDF2MWgtMXpNMTMgMTRoMXYxaC0xek0xNiAxNGgxdjFoLTF6TTE4IDE0aDF2MWgtMXpNMTkgMTRoMXYxaC0xek0yMSAxNGgxdjFoLTF6TTI1IDE0aDF2MWgtMXpNMjYgMTRoMXYxaC0xek00IDE1aDF2MWgtMXpNOSAxNWgxdjFoLTF6TTEyIDE1aDF2MWgtMXpNMTQgMTVoMXYxaC0xek0xNSAxNWgxdjFoLTF6TTIzIDE1aDF2MWgtMXpNMjQgMTVoMXYxaC0xek0yNiAxNWgxdjFoLTF6TTI3IDE1aDF2MWgtMXpNNCAxNmgxdjFoLTF6TTUgMTZoMXYxaC0xek02IDE2aDF2MWgtMXpNNyAxNmgxdjFoLTF6TTkgMTZoMXYxaC0xek0xMCAxNmgxdjFoLTF6TTExIDE2aDF2MWgtMXpNMTQgMTZoMXYxaC0xek0xNSAxNmgxdjFoLTF6TTE2IDE2aDF2MWgtMXpNMTggMTZoMXYxaC0xek0xOSAxNmgxdjFoLTF6TTIxIDE2aDF2MWgtMXpNMjIgMTZoMXYxaC0xek0yMyAxNmgxdjFoLTF6TTI1IDE2aDF2MWgtMXpNMjYgMTZoMXYxaC0xek0yNyAxNmgxdjFoLTF6TTI4IDE2aDF2MWgtMXpNNCAxN2gxdjFoLTF6TTUgMTdoMXYxaC0xek02IDE3aDF2MWgtMXpNNyAxN2gxdjFoLTF6TTkgMTdoMXYxaC0xek0xMSAxN2gxdjFoLTF6TTEyIDE3aDF2MWgtMXpNMTMgMTdoMXYxaC0xek0xNCAxN2gxdjFoLTF6TTE4IDE3aDF2MWgtMXpNMTkgMTdoMXYxaC0xek0yMCAxN2gxdjFoLTF6TTI0IDE3aDF2MWgtMXpNMjcgMTdoMXYxaC0xek02IDE4aDF2MWgtMXpNNyAxOGgxdjFoLTF6TTkgMThoMXYxaC0xek0xMCAxOGgxdjFoLTF6TTExIDE4aDF2MWgtMXpNMTQgMThoMXYxaC0xek0xNyAxOGgxdjFoLTF6TTE4IDE4aDF2MWgtMXpNMTkgMThoMXYxaC0xek0yMCAxOGgxdjFoLTF6TTIxIDE4aDF2MWgtMXpNMjMgMThoMXYxaC0xek0yNCAxOGgxdjFoLTF6TTI1IDE4aDF2MWgtMXpNMjYgMThoMXYxaC0xek05IDE5aDF2MWgtMXpNMTQgMTloMXYxaC0xek0xNiAxOWgxdjFoLTF6TTE5IDE5aDF2MWgtMXpNMjEgMTloMXYxaC0xek0yMiAxOWgxdjFoLTF6TTIzIDE5aDF2MWgtMXpNMjQgMTloMXYxaC0xek0yNiAxOWgxdjFoLTF6TTI3IDE5aDF2MWgtMXpNNCAyMGgxdjFoLTF6TTUgMjBoMXYxaC0xek04IDIwaDF2MWgtMXpNOSAyMGgxdjFoLTF6TTEwIDIwaDF2MWgtMXpNMTIgMjBoMXYxaC0xek0xMyAyMGgxdjFoLTF6TTE1IDIwaDF2MWgtMXpNMTYgMjBoMXYxaC0xek0yMCAyMGgxdjFoLTF6TTIxIDIwaDF2MWgtMXpNMjIgMjBoMXYxaC0xek0yMyAyMGgxdjFoLTF6TTI0IDIwaDF2MWgtMXpNMjUgMjBoMXYxaC0xek0yNiAyMGgxdjFoLTF6TTEyIDIxaDF2MWgtMXpNMTMgMjFoMXYxaC0xek0xNCAyMWgxdjFoLTF6TTE2IDIxaDF2MWgtMXpNMTcgMjFoMXYxaC0xek0xOCAyMWgxdjFoLTF6TTE5IDIxaDF2MWgtMXpNMjAgMjFoMXYxaC0xek0yNCAyMWgxdjFoLTF6TTQgMjJoMXYxaC0xek01IDIyaDF2MWgtMXpNNiAyMmgxdjFoLTF6TTcgMjJoMXYxaC0xek04IDIyaDF2MWgtMXpNOSAyMmgxdjFoLTF6TTEwIDIyaDF2MWgtMXpNMTIgMjJoMXYxaC0xek0xNCAyMmgxdjFoLTF6TTE1IDIyaDF2MWgtMXpNMTYgMjJoMXYxaC0xek0xNyAyMmgxdjFoLTF6TTIwIDIyaDF2MWgtMXpNMjIgMjJoMXYxaC0xek0yNCAyMmgxdjFoLTF6TTQgMjNoMXYxaC0xek0xMCAyM2gxdjFoLTF6TTE0IDIzaDF2MWgtMXpNMTYgMjNoMXYxaC0xek0xOCAyM2gxdjFoLTF6TTIwIDIzaDF2MWgtMXpNMjQgMjNoMXYxaC0xek0yNSAyM2gxdjFoLTF6TTI2IDIzaDF2MWgtMXpNNCAyNGgxdjFoLTF6TTYgMjRoMXYxaC0xek03IDI0aDF2MWgtMXpNOCAyNGgxdjFoLTF6TTEwIDI0aDF2MWgtMXpNMTIgMjRoMXYxaC0xek0xNCAyNGgxdjFoLTF6TTE1IDI0aDF2MWgtMXpNMTYgMjRoMXYxaC0xek0yMCAyNGgxdjFoLTF6TTIxIDI0aDF2MWgtMXpNMjIgMjRoMXYxaC0xek0yMyAyNGgxdjFoLTF6TTI0IDI0aDF2MWgtMXpNMjUgMjRoMXYxaC0xek0yNiAyNGgxdjFoLTF6TTQgMjVoMXYxaC0xek02IDI1aDF2MWgtMXpNNyAyNWgxdjFoLTF6TTggMjVoMXYxaC0xek0xMCAyNWgxdjFoLTF6TTEzIDI1aDF2MWgtMXpNMTUgMjVoMXYxaC0xek0xNiAyNWgxdjFoLTF6TTE4IDI1aDF2MWgtMXpNMjAgMjVoMXYxaC0xek0yMSAyNWgxdjFoLTF6TTIyIDI1aDF2MWgtMXpNMjMgMjVoMXYxaC0xek0yNiAyNWgxdjFoLTF6TTI3IDI1aDF2MWgtMXpNMjggMjVoMXYxaC0xek00IDI2aDF2MWgtMXpNNiAyNmgxdjFoLTF6TTcgMjZoMXYxaC0xek04IDI2aDF2MWgtMXpNMTAgMjZoMXYxaC0xek0xNCAyNmgxdjFoLTF6TTE1IDI2aDF2MWgtMXpNMTYgMjZoMXYxaC0xek0xNyAyNmgxdjFoLTF6TTE4IDI2aDF2MWgtMXpNMjIgMjZoMXYxaC0xek0yNSAyNmgxdjFoLTF6TTI3IDI2aDF2MWgtMXpNNCAyN2gxdjFoLTF6TTEwIDI3aDF2MWgtMXpNMTMgMjdoMXYxaC0xek0xNSAyN2gxdjFoLTF6TTE2IDI3aDF2MWgtMXpNMTggMjdoMXYxaC0xek0xOSAyN2gxdjFoLTF6TTIxIDI3aDF2MWgtMXpNMjMgMjdoMXYxaC0xek0yNCAyN2gxdjFoLTF6TTI1IDI3aDF2MWgtMXpNMjYgMjdoMXYxaC0xek0yNyAyN2gxdjFoLTF6TTQgMjhoMXYxaC0xek01IDI4aDF2MWgtMXpNNiAyOGgxdjFoLTF6TTcgMjhoMXYxaC0xek04IDI4aDF2MWgtMXpNOSAyOGgxdjFoLTF6TTEwIDI4aDF2MWgtMXpNMTIgMjhoMXYxaC0xek0xNCAyOGgxdjFoLTF6TTE1IDI4aDF2MWgtMXpNMTYgMjhoMXYxaC0xek0yMSAyOGgxdjFoLTF6TTI2IDI4aDF2MWgtMXpNMjcgMjhoMXYxaC0xek0yOCAyOGgxdjFoLTF6Ii8+PC9zdmc+" alt="Toybird LabsのQRコード"></a>
+</footer>
+</div>
+</main>
+<script>
+const full=document.getElementById('full');
+if(document.fullscreenEnabled && document.documentElement.requestFullscreen){
+  full.hidden=false;
+  full.addEventListener('click',()=>document.documentElement.requestFullscreen().catch(()=>{full.hidden=true;}));
+}
+</script>
+</body>
+</html>
