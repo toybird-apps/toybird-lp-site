@@ -17,7 +17,8 @@ a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outlin
 .top{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
 .eyebrow,.heading{color:var(--mint);font-weight:750;letter-spacing:.08em}
 .eyebrow{font-size:1.03cqw}
-h1{margin:.24em 0 0;font-size:3.04cqw;line-height:1.16;letter-spacing:.015em;white-space:nowrap}
+h1{display:flex;align-items:center;gap:.65cqw;margin:.24em 0 0;font-size:3.04cqw;line-height:1.16;letter-spacing:.015em;white-space:nowrap}
+.toy-logo{display:block;flex:none;width:3.2cqw;height:3.2cqw;object-fit:contain}
 .slash{color:#8fabb0;font-weight:400;margin:0 .18em}
 button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border:1px solid #526b72;padding:.60em .85em;border-radius:.5em;white-space:nowrap;cursor:pointer}
 .bands{display:grid;grid-template-columns:1fr;gap:1.30cqw;align-content:start;min-height:0}
@@ -44,7 +45,7 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 <main class="slide" aria-labelledby="speaker">
 <div class="inner">
 <header class="top">
-<div class="identity"><div class="eyebrow">自己紹介</div><h1 id="speaker"><span>Toybird Labs <span class="slash">/</span> 飯野昌紀</span></h1></div>
+<div class="identity"><div class="eyebrow">自己紹介</div><h1 id="speaker"><img class="toy-logo" width="80" height="80" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjMwIiBmaWxsPSIjMGIxOTMyIi8+PGNpcmNsZSBjeD0iNTgiIGN5PSI1NSIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI5Ii8+PGNpcmNsZSBjeD0iNTgiIGN5PSI1NSIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJkN2NmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTYxIDUwIEw4OCA4NCBMNzUgODUgTDgyIDEwNCBMNzAgMTA5IEw2MyA4OSBMNTEgOTggWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMDYxMjIyIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>Toybird Labs <span class="slash">/</span> 飯野昌紀</span></h1></div>
 <button id="full" type="button" hidden>全画面で表示</button>
 </header>
 <div class="bands">
@@ -70,7 +71,7 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 <li class="app"><div class="app-line"><h3><a href="/koesub/">声サブ</a></h3><p>- 外資系を目指す人・外資系で勤務する人向けリアルタイム翻訳</p></div></li>
 <li class="app"><div class="app-line"><h3><a href="/prompt-ready/">Prompt Ready</a></h3><p>- AIプロンプト作成支援ツール</p></div></li>
 </ul>
-<p class="count">iOS・macOS・Windows向けに計18アプリをリリース</p>
+<p class="count">など、iOS・macOS・Windows向けに計18アプリをリリース</p>
 </section>
 <section aria-labelledby="platform">
 <h2 class="heading" id="platform">自社プラットフォーム <span class="new">New</span></h2>
