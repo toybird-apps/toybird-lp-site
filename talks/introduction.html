@@ -13,8 +13,8 @@
 body{margin:0;background:#091218;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans CJK JP",Meiryo,sans-serif;min-height:100svh;display:grid;place-items:center}
 a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:.22em}
 .slide{width:min(100%,177.777svh);aspect-ratio:16/9;container-type:inline-size;background:radial-gradient(ellipse at 85% 5%,#23443e 0,transparent 57%),linear-gradient(135deg,#192c39,#101e29 75%);overflow:hidden}
-.inner{padding:3.4cqw 5cqw 2.55cqw;display:grid;grid-template-rows:auto 1fr auto;gap:2.4cqw;height:100%}
-.top,.bottom{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
+.inner{padding:3.4cqw 5cqw 2.55cqw;display:grid;grid-template-rows:auto 1fr;gap:2.4cqw;height:100%}
+.top{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
 .identity{min-width:0}
 .eyebrow,.heading{color:var(--mint);font-weight:750;letter-spacing:.10em;font-size:1.14cqw}
 h1{margin:.32em 0 0;display:flex;align-items:center;gap:.86cqw;flex-wrap:wrap;font-size:3.55cqw;line-height:1.16;letter-spacing:.015em}
@@ -34,8 +34,7 @@ button{font:inherit;font-size:1.10cqw;color:var(--ink);background:#192d36;border
 .startup-img{width:10cqw}.kitty-img{width:8.2cqw}
 .press{display:flex;align-items:center;gap:.27cqw;white-space:nowrap;font-size:.82cqw;color:#e0eee9}
 .press img{width:1.47cqw;height:1.47cqw;border-radius:.23cqw}
-.bottom{border-top:1px solid var(--line);padding-top:1.03cqw}
-.count{margin:0;font-size:1.37cqw;color:var(--muted)}.count strong{color:var(--mint);font-size:1.87cqw}
+.count{margin:1.15cqw 0 0 1.8cqw;font-size:1.19cqw;color:var(--muted);font-weight:400}
 
 
 
@@ -73,11 +72,9 @@ button{font:inherit;font-size:1.10cqw;color:var(--ink);background:#192d36;border
 <li class="app"><div class="app-line"><h3><a href="/koesub/">声サブ / KoeSub</a></h3><p>外資系を目指す人向けのリアルタイム翻訳</p></div></li>
 <li class="app"><div class="app-line"><h3><a href="/prompt-ready/">Prompt Ready</a></h3><p>AIプロンプトの作成支援</p></div></li>
 </ul>
+<p class="count">iOS・macOS・Windows向けに計18アプリをリリース</p>
 </section>
 </div>
-<footer class="bottom">
-<p class="count">iOS・macOS・Windows向けに <strong>計18アプリ</strong> をリリース</p>
-</footer>
 </div>
 </main>
 <script>
