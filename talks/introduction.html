@@ -12,7 +12,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#091218;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans CJK JP",Meiryo,sans-serif;min-height:100svh;display:grid;place-items:center}
 a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:.22em}
-.slide{width:min(100%,177.777svh);aspect-ratio:16/9;container-type:inline-size;background:radial-gradient(ellipse at 85% 5%,#23443e 0,transparent 57%),linear-gradient(135deg,#192c39,#101e29 75%);overflow:hidden}
+.slide{position:relative;width:min(100%,177.777svh);aspect-ratio:16/9;container-type:inline-size;background:radial-gradient(ellipse at 85% 5%,#23443e 0,transparent 57%),linear-gradient(135deg,#192c39,#101e29 75%);overflow:hidden}
 .inner{padding:3.1cqw 5cqw 2.5cqw;display:grid;grid-template-rows:auto 1fr;gap:1.6cqw;height:100%}
 .top{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
 .eyebrow,.heading{color:var(--mint);font-weight:750;letter-spacing:.08em}
@@ -37,6 +37,10 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 .startup-img{width:10cqw}.kitty-img{width:9.2cqw}
 .press img{display:block;width:8.1cqw;height:auto;border-radius:.23cqw}
 .count{margin:.58cqw 0 0 1.95cqw;font-size:1.19cqw}
+.app-preview{position:absolute;right:5cqw;top:27.15cqw;width:22cqw;margin:0;z-index:1}
+.app-preview a,.app-preview img{display:block;width:100%}
+.app-preview img{height:auto;aspect-ratio:3/2;border:1px solid #5b747c;border-radius:.70cqw;background:#eae6f2}
+.app-preview figcaption{margin:.38cqw 0 0;text-align:center;color:var(--muted);font-size:.94cqw;line-height:1.18;white-space:nowrap}
 :fullscreen .slide{margin:auto}:fullscreen button{visibility:hidden}
 @media print{@page{size:landscape;margin:0}body{min-height:0;display:block}.slide{width:100%;aspect-ratio:16/9;print-color-adjust:exact;-webkit-print-color-adjust:exact}button{display:none}}
 </style>
@@ -79,6 +83,10 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 </section>
 </div>
 </div>
+<figure class="app-preview">
+<a href="/pocket-screen/#ai-monitor"><img src="/pocket-screen/assets/ai-monitor-team-chat.webp" width="1536" height="1024" alt="作業中のチームチャット画面の右上に、AIの進捗を小窓で表示するPocket Screenの利用イメージ"></a>
+<figcaption>Pocket Screen / AI Monitor</figcaption>
+</figure>
 </main>
 <script>
 const full=document.getElementById('full');
