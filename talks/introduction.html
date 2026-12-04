@@ -40,6 +40,10 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 .app-preview{position:absolute;right:5cqw;top:27.15cqw;width:22cqw;margin:0;z-index:1}
 .app-preview a,.app-preview img{display:block;width:100%}
 .app-preview img{height:auto;aspect-ratio:3/2;border:1px solid #5b747c;border-radius:.70cqw;background:#eae6f2}
+.app-preview a{position:relative}
+.ai-panel-mark{position:absolute;pointer-events:none;inset:5.35% 2% auto 63.4%;height:27.4%;border:max(1px,.16cqw) solid var(--mint);border-radius:.43cqw;box-shadow:0 0 0 1px #142d26}
+.ai-panel-label{position:absolute;pointer-events:none;top:37%;right:2%;padding:.22em .55em;background:#18352d;color:#d6ffea;border-radius:.32em;font-size:clamp(7px,1.06cqw,21px);font-weight:750;line-height:1.2;white-space:nowrap}
+.ai-panel-label::before{content:"";position:absolute;left:50%;bottom:100%;height:.64cqw;border-left:max(1px,.11cqw) solid #225343}
 .app-preview figcaption{margin:.38cqw 0 0;text-align:center;color:var(--muted);font-size:.94cqw;line-height:1.18;white-space:nowrap}
 .slide-footer{position:absolute;left:5cqw;right:5cqw;bottom:2.50cqw;border-top:1px solid var(--line);padding-top:.78cqw;text-align:center;white-space:nowrap;font-size:1.27cqw;font-weight:650;line-height:1.35;color:var(--mint)}
 :fullscreen .slide{margin:auto}:fullscreen button{visibility:hidden}
@@ -58,7 +62,7 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 <h2 class="heading" id="career">キャリア</h2>
 <ul class="career">
 <li>複数の外資系で20年以上勤務。直近はセールス、以前はプリ・ポストのエンジニア。</li>
-<li>2026年4月から完全独学でアプリ開発を開始。自社開発ブランドのToybird Labsとしてリリース開始。</li>
+<li>2026年4月から<strong>完全独学で</strong>アプリ開発を開始。自社開発ブランドのToybird Labsとしてリリース開始。</li>
 <li>受託開発は行なっておらず、自社ブランドアプリの販売に特化</li>
 <li>2026年12月時点で売上の8割は日本以外。海外売上はUS、EUの順</li>
 </ul>
@@ -85,7 +89,7 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 </div>
 </div>
 <figure class="app-preview">
-<a href="/pocket-screen/#ai-monitor"><img src="/pocket-screen/assets/ai-monitor-team-chat.webp" width="1536" height="1024" alt="作業中のチームチャット画面の右上に、AIの進捗を小窓で表示するPocket Screenの利用イメージ"></a>
+<a href="/pocket-screen/#ai-monitor"><img src="/pocket-screen/assets/ai-monitor-team-chat.webp" width="1536" height="1024" alt="作業中のチームチャット画面の右上に、AIの進捗を小窓で表示するPocket Screenの利用イメージ"><span class="ai-panel-mark" aria-hidden="true"></span><span class="ai-panel-label" aria-hidden="true">AIの進捗</span></a>
 <figcaption>Pocket Screen / AI Monitor</figcaption>
 </figure>
 <footer class="slide-footer">使ってみた声も、ちょっとしたお誘いも、大歓迎です！</footer>
