@@ -1,6 +1,7 @@
-/* Shared LP / Labs award motion: 32 CSS px/s, Product Hunt centered immediately, then a seamless loop. */
+/* Shared LP / Labs award motion: 32 CSS px/s by default, Product Hunt centered immediately, then a seamless loop. */
 (() => {
   document.querySelectorAll('.ps-awards').forEach(band => {
+    const speed = Number(band.dataset.scrollSpeed) > 0 ? Number(band.dataset.scrollSpeed) : 32;
     const viewport = band.querySelector('.ps-awards-viewport');
     const track = band.querySelector('.ps-awards-track');
     const group = band.querySelector('.ps-awards-group');
@@ -60,7 +61,7 @@
     document.addEventListener('visibilitychange', () => { last = 0; });
     function frame(t) {
       if (!manual && !hover && visible && !document.hidden) {
-        if(last) x -= Math.min(t-last,100)/1000*32;
+        if(last) x -= Math.min(t-last,100)/1000*speed;
         if(x <= -cycle) x += cycle;
         track.style.transform = `translateX(${x}px)`;
         last = t;
