@@ -89,3 +89,18 @@ section{padding:92px 0}.section-soft{background:var(--soft)}.kicker{font-size:12
 .hero .subtitle p {font-size:clamp(18px,1.7vw,23px);line-height:1.55}
 .hero .subtitle-kicker,.hero .demo-caption {font-size:14px}
 @media(max-width:760px){.hero .hero-copy h1{font-size:clamp(24px,7.75vw,43px)}.koe-voice{padding:20px}}
+
+/* Size the two headline lines against the copy column. */
+.hero-copy{container-type:inline-size;min-width:0}
+.hero .hero-copy h1{white-space:nowrap;font-size:min(50px,4vw)}
+.hero .hero-copy h1 em{white-space:inherit}
+@media(max-width:950px){.hero .hero-copy h1{font-size:min(48px,7.55vw)}}
+@supports (font-size:1cqi){
+  .hero .hero-copy h1{font-size:min(54px,8.95cqi)}
+}
+h2,h3{text-wrap:balance}
+h2{word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:700px){
+  .section-title,.conclusion h2,#concept .section-title{font-size:min(32px,7.2vw)}
+  .exclusions h2{font-size:min(28px,6.6vw)}
+}
