@@ -79,3 +79,13 @@ section{padding:92px 0}.section-soft{background:var(--soft)}.kicker{font-size:12
 @media(max-width:360px){
   .hero h1{font-size:clamp(29px,8.3vw,33px)}
 }
+
+.hero .hero-copy h1 {font-size:clamp(26px,4.05vw,54px);line-height:1.32}
+.hero .hero-copy h1 em {white-space:normal}
+.hero .hero-intro strong {color:#33237e}
+.koe-voice {padding:25px 30px 14px;color:#eef2ff}
+.koe-voice strong {font-size:14px;color:#bac9ff}
+.koe-voice p {margin:8px 0 12px;font-size:clamp(19px,2vw,24px);line-height:1.45}
+.hero .subtitle p {font-size:clamp(18px,1.7vw,23px);line-height:1.55}
+.hero .subtitle-kicker,.hero .demo-caption {font-size:14px}
+@media(max-width:760px){.hero .hero-copy h1{font-size:clamp(24px,7.75vw,43px)}.koe-voice{padding:20px}}

@@ -63,7 +63,35 @@ osTabs.forEach((tab, index) => {
   });
 });
 
-selectOS('windows', false);
+const adParams = new URLSearchParams(location.search);
+const meetingVideo = adParams.get('utm_source') === 'yahoo' &&
+  adParams.get('utm_medium') === 'display' &&
+  adParams.get('utm_campaign') === 'ly_202612_prompt_ready_display' &&
+  adParams.get('utm_content') === 'pr_video01';
+const heroOS = meetingVideo ? preferredDeviceOS() : null;
+if (meetingVideo) {
+  const top = document.querySelector('#top');
+  top.classList.add('meeting-video');
+  top.querySelector('.hero-title-line').textContent = 'AIには、いつも';
+  top.querySelector('.hero-title-accent').textContent = '「要約して」だけ？';
+  top.querySelector('.hero-lead').textContent = 'AIへの頼み方に迷ったら、やりたいことを選んでください。プロンプト・レディが、いつものAIに貼り付ける依頼文を作ります。';
+  top.querySelector('.hero-lead + p').textContent = '会議のメモから、誰が、何を、いつまでにやるかを一覧に。';
+  const visual = top.querySelector('.hero-visual');
+  visual.setAttribute('aria-label', '会議メモを整理する例');
+  visual.replaceChildren(document.querySelector('#meeting-video-example').content.cloneNode(true));
+  const buttons = top.querySelector('.hero-store-actions');
+  const mac = buttons.querySelector('[data-os-cta="macos"]');
+  mac.querySelector('strong').textContent = 'Mac App Storeで見る';
+  mac.querySelector('em').textContent = 'Mac版を購入';
+  if (heroOS === 'macos') {
+    buttons.prepend(mac);
+    for (const a of buttons.querySelectorAll('[data-os-cta]')) {
+      a.classList.toggle('button-primary', a === mac);
+      a.classList.toggle('button-secondary', a !== mac);
+    }
+  }
+}
+selectOS(heroOS || 'windows', false);
 
 const WINDOWS_STORE_URL = 'https://apps.microsoft.com/detail/9pd31c5s8v7p?hl=ja-JP&gl=JP';
 const MAC_STORE_URL = 'https://apps.apple.com/jp/app/prompt-ready-ai%E4%BE%9D%E9%A0%BC%E6%96%87%E4%BD%9C%E6%88%90/id6779955570?mt=12';
@@ -97,6 +125,6 @@ configureOSRecommendations();
 
 document.querySelectorAll('[data-app-info-link]').forEach((link) => {
   link.addEventListener('click', () => {
-    selectOS('windows', false);
+    selectOS(heroOS || 'windows', false);
   });
 });

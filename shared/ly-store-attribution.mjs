@@ -15,7 +15,7 @@ export function attributedStoreLink(href, search, pathname) {
   if (url.protocol !== 'https:') return null;
   const channel = q.get('utm_medium') === 'cpc' ? 'search' : 'display';
   const expectedOS = q.get('ly_os');
-  const route = 'lp';
+  const route = product.code === 'pr' && channel === 'display' && q.get('utm_content') === 'pr_video01' ? 'video01' : 'lp';
   const storeOS = url.hostname === 'apps.microsoft.com' ? 'windows' : product.code === 'ais' ? 'ios' : 'macos';
   const crossed = expectedOS && expectedOS !== storeOS;
   const campaign = `ly26dec_${product.code}_${channel}_${storeOS}_${route}${crossed ? '_cross' : ''}`;

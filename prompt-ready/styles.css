@@ -359,3 +359,16 @@ section[id]{scroll-margin-top:92px}
 .language-list span{padding:4px 8px;border:1px solid #e0e7f7;border-radius:999px;background:#fff;color:#5d6880;font-size:9px;font-weight:750;line-height:1.2}
 @media(max-width:900px){.language-support-card{max-width:660px;margin:-13px auto 27px;text-align:left}.language-support-heading{justify-content:center}.language-list{justify-content:center}}
 @media(max-width:600px){.language-support-card{padding:13px;margin:-10px auto 23px}.language-support-heading{align-items:flex-start}.language-support-heading strong{font-size:12px}.language-support-heading small{font-size:8.5px}.language-list{gap:5px}.language-list span{font-size:8px;padding:4px 7px}}
+
+.meeting-video .hero-visual{display:block;min-height:0;height:auto;overflow:visible}
+.meeting-video .hero-store-button strong{white-space:normal;line-height:1.4}
+.meeting-video .hero-store-button.is-recommended:after{display:none}
+.meeting-video .hero-store-button small,.meeting-video .hero-store-button em{font-size:12px}
+.meeting-example{padding:clamp(18px,3vw,38px);background:#111b40;color:#fff;border-radius:24px;box-shadow:0 25px 58px #111b4026;font-size:clamp(16px,1.4vw,19px);line-height:1.75;text-align:left}
+.meeting-example h2{font-size:clamp(22px,2.3vw,32px);margin:0;color:white;line-height:1.4}
+.meeting-example p{font-size:inherit;color:#edf2ff;margin:12px 0 21px}
+.meeting-example strong{color:#d9ff79}
+.meeting-example table{border-collapse:collapse;width:100%;color:#111b40;background:white;border-radius:12px;overflow:hidden}
+.meeting-example caption{color:#fff;font-size:15px;text-align:left;padding:0 0 7px}
+.meeting-example th,.meeting-example td{padding:10px 4px;text-align:center;border-bottom:1px solid #ddd}
+.meeting-example th{background:#d9ff79}
