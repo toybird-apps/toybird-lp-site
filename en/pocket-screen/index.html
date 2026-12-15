@@ -85,6 +85,12 @@
 @media(max-width:600px){.hero-product-shot{border-radius:18px}.proof-grid-secondary{margin-top:42px}}
 @media(min-width:901px){.proof-grid-secondary .mode-heading{font-size:clamp(36px,3.15vw,50px);line-height:1.14}.proof-grid-secondary .mode-heading span{white-space:nowrap}}
 
+/* AI Monitor demo on the English product page */
+.ps-ai-media iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:16px;background:var(--ink);box-shadow:0 18px 48px rgba(31,68,117,.12)}
+.ps-ai-media figcaption{margin-top:12px;color:var(--muted);font-size:14px;text-align:center}
+.ps-ai-media .text-link{font-size:inherit}
+.ps-ai-media .text-link:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+
 /* Pocket Screen Stream Deck Mobile section: page-local styles only. */
 .ps-mobile{background:linear-gradient(180deg,#f2f7ff 0%,#fff 100%)}
 .ps-mobile-heading{max-width:900px;margin:0 0 28px}
@@ -268,7 +274,8 @@
 <p class="ps-ai-description">Keep a supported AI conversation in a floating window on your Mac. Glance at its progress while you reply to a teammate. AI Monitor supports Codex and Claude Code, as well as some ChatGPT Work and Claude Chat conversations. Update timing varies by conversation.</p>
 </div>
 <figure class="ps-ai-media">
-<img src="assets/ai-monitor-team-chat.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Illustration of replying in team chat while following Claude Code tests in a small floating window."/>
+<iframe title="How to monitor Codex and Claude Code on Mac with Pocket Screen" src="https://www.youtube-nocookie.com/embed/oXmdYnnDo_U" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+<figcaption>AI Monitor demo (1:07) · <a class="text-link" data-track-cta="" data-cta-id="ai_monitor_youtube" data-cta-location="ai_monitor" href="https://www.youtube.com/watch?v=oXmdYnnDo_U" target="_blank" rel="noopener noreferrer">Watch on YouTube <span aria-hidden="true">↗</span></a></figcaption>
 </figure>
 <div class="ps-ai-actions">
 <a class="button button-primary app-store-link" data-app-name="pocket-screen" data-track-cta="" data-cta-id="app_store_ai_monitor" data-cta-location="ai_monitor" data-store-event="app_store_click" data-store-platform="macos" href="https://apps.apple.com/us/app/id6788211562" target="_blank" rel="noopener noreferrer">Try it free on the Mac App Store</a>
