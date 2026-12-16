@@ -74,18 +74,11 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 .answer h3{font-size:2.32cqw;line-height:1.25;letter-spacing:.02em;margin:0;color:var(--mint)}
 .answer p{font-size:1.84cqw;line-height:1.45;margin:.52cqw 0 0;font-weight:580}
 #monitor .slide-footer{font-size:1.06cqw;text-align:left;color:var(--muted);font-weight:500}
-.steps{display:inline-flex;gap:.4cqw;align-items:center;margin-left:.8cqw}
-.steps i{height:.37cqw;width:2.4cqw;border-radius:1cqw;background:#48616c}
-.steps i.active{background:var(--mint)}
-[data-reveal]{transition:opacity .22s ease-out}
-.pending{opacity:0;visibility:hidden}
-@media(prefers-reduced-motion:reduce){[data-reveal]{transition:none}}
 @media print{
-  .deck-nav,.steps{display:none}
+  .deck-nav{display:none}
   .slide{overflow:visible;aspect-ratio:auto}
   #profile,#monitor{display:block!important;position:relative;height:56.25cqw;background:linear-gradient(130deg,#192c39,#152e32)}
   #monitor{break-before:page}
-  .pending{opacity:1;visibility:visible}
 }
 </style>
 </head>
@@ -153,7 +146,7 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
       <h3>AIが私の返事を待っていた</h3>
       <p>30分後に戻ったら、開始5分で<br>「どちらにしますか？」と聞かれていた。</p>
     </article>
-    <article class="case" data-reveal="2">
+    <article class="case">
       <svg viewBox="0 0 400 90" aria-hidden="true">
         <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 31H221" stroke="#a6f0cf" stroke-dasharray="6 7"/><path d="M211 22L221 31 211 40" stroke="#a6f0cf"/>
@@ -166,18 +159,18 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
       <p>ボタンの間隔だけ直してほしかったのに、<br>ログイン画面全体を作り直していた。</p>
     </article>
   </div>
-  <div class="answer" data-reveal="3">
+  <div class="answer">
     <img src="/pocket-screen/assets/app-icon.png" alt="" width="112" height="112">
     <div><h3>Pocket Screen <span class="slash">/</span> AI Monitor</h3>
       <p>別のアプリで作業しながら、選んだ複数の会話を最前面の小窓で追えます。</p>
     </div>
   </div>
-  <footer class="slide-footer">Toybird Labs <span class="slash">/</span> 飯野昌紀 <span class="steps" aria-hidden="true"><i></i><i></i><i></i></span></footer>
+  <footer class="slide-footer">Toybird Labs <span class="slash">/</span> 飯野昌紀</footer>
 </section>
 <nav class="deck-nav" aria-label="スライド操作" hidden>
   <button type="button" id="prev" title="戻る（←）" aria-label="戻る"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3l-7 7 7 7"/></svg></button>
   <span id="number" aria-live="polite">1 / 2</span>
-  <button type="button" id="next" title="進む（→ またはスペース）" aria-label="進む"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></button>
+  <button type="button" id="next" title="2ページ目へ（→ またはスペース）" aria-label="進む"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></button>
 </nav>
 </main>
 <script>
@@ -196,37 +189,32 @@ const monitorPage=document.getElementById('monitor');
 const prev=document.getElementById('prev');
 const next=document.getElementById('next');
 const number=document.getElementById('number');
-const cues=Array.from(document.querySelectorAll('[data-reveal]'));
-const steps=Array.from(document.querySelectorAll('.steps i'));
-let step=0;
-function showStep(value){
-  step=Math.max(0,Math.min(3,value));
-  profile.hidden=step>0;
-  monitorPage.hidden=step===0;
-  for(const cue of cues) cue.classList.toggle('pending',step<Number(cue.dataset.reveal));
-  steps.forEach((dot,i)=>dot.classList.toggle('active',i<step));
-  number.textContent=step===0?'1 / 2':'2 / 2';
-  number.setAttribute('aria-label',step===0?'自己紹介':'AI Monitor、ステップ'+step+'/3');
-  prev.disabled=step===0;
-  next.disabled=step===3;
+let page=1;
+function showPage(value){
+  page=Math.max(1,Math.min(2,value));
+  profile.hidden=page!==1;
+  monitorPage.hidden=page!==2;
+  number.textContent=page+' / 2';
+  prev.disabled=page===1;
+  next.disabled=page===2;
 }
-function fromHash(){showStep(location.hash==='#ai-monitor'?3:0)}
+function fromHash(){showPage(location.hash==='#ai-monitor'?2:1)}
 fromHash();
 window.addEventListener('hashchange',fromHash);
 document.querySelector('.deck-nav').hidden=false;
-prev.addEventListener('click',()=>showStep(step-1));
-next.addEventListener('click',()=>showStep(step+1));
+prev.addEventListener('click',()=>showPage(1));
+next.addEventListener('click',()=>showPage(2));
 deck.addEventListener('click',event=>{
   if(event.target.closest('a,button,nav')||event.defaultPrevented||window.getSelection()?.toString()) return;
-  showStep(step+1);
+  showPage(2);
 });
 document.addEventListener('keydown',event=>{
   if(event.altKey||event.ctrlKey||event.metaKey||event.isComposing||event.defaultPrevented) return;
   if(event.key===' '&&event.target.closest('a,#full,#monitor-full')) return;
-  const delta={ArrowRight:1,PageDown:1,' ':1,ArrowLeft:-1,PageUp:-1,Home:-3,End:3}[event.key];
-  if(typeof delta!=='number') return;
+  const targetPage={ArrowRight:2,PageDown:2,' ':2,ArrowLeft:1,PageUp:1,Home:1,End:2}[event.key];
+  if(typeof targetPage!=='number') return;
   event.preventDefault();
-  if(!event.repeat) showStep(step+delta);
+  showPage(targetPage);
 });
 </script>
 </body>
