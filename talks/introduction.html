@@ -48,10 +48,50 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 .slide-footer{position:absolute;left:5cqw;right:5cqw;bottom:2.50cqw;border-top:1px solid var(--line);padding-top:.78cqw;text-align:center;white-space:nowrap;font-size:1.27cqw;font-weight:650;line-height:1.35;color:#fff}
 :fullscreen .slide{margin:auto}:fullscreen button{visibility:hidden}
 @media print{@page{size:landscape;margin:0}body{min-height:0;display:block}.slide{width:100%;aspect-ratio:16/9;print-color-adjust:exact;-webkit-print-color-adjust:exact}button{display:none}}
+#profile{height:100%}
+/* Slide controls stay available in full screen. */
+[hidden]{display:none!important}
+:fullscreen .deck-nav button{visibility:visible}
+.deck-nav{position:absolute;z-index:2;bottom:1.65cqw;right:5cqw;display:flex;align-items:center;gap:.74cqw;color:var(--muted);font-size:1.04cqw;font-variant-numeric:tabular-nums}
+.deck-nav button{display:grid;place-items:center;width:2.9cqw;height:2.9cqw;padding:0;border-radius:50%;color:var(--mint);border-color:#648480}
+.deck-nav button:hover{background:#254742}
+.deck-nav button:disabled{visibility:hidden;cursor:default}
+.deck-nav svg{width:1.4cqw;stroke:currentColor;fill:none;stroke-width:2}
+#monitor{height:100%;padding:3.65cqw 5cqw 0}
+#monitor-full{position:absolute;right:5cqw;top:3.3cqw}
+#monitor .eyebrow{font-size:1.32cqw}
+#question{font-size:3.22cqw;line-height:1.36;letter-spacing:.01em;margin:.65cqw 0 2.42cqw;white-space:nowrap}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:2.7cqw}
+.case{--accent:#ffb05f;padding:1.85cqw 2.1cqw 1.7cqw;border:1px solid #496269;border-radius:1.35cqw;background:linear-gradient(135deg,#ffffff0b,#050f1826)}
+.case+.case{--accent:#a1caff}
+.case h3{font-size:2.23cqw;line-height:1.4;margin:0;color:var(--accent)}
+.case p{font-size:1.67cqw;line-height:1.55;margin:.62cqw 0 0}
+.case svg{display:block;width:100%;height:8.65cqw;margin-bottom:.7cqw;color:var(--accent);overflow:visible}
+.case svg text{font-size:15px;fill:var(--muted);font-weight:570}
+.case svg .em{font-size:18px;font-weight:720;fill:currentColor}
+.answer{margin-top:2.8cqw;display:flex;gap:1.55cqw;align-items:center;border-top:1px solid #506867;padding-top:1.82cqw}
+.answer img{display:block;width:6.6cqw;height:6.6cqw;clip-path:inset(5% round 17%)}
+.answer h3{font-size:2.32cqw;line-height:1.25;letter-spacing:.02em;margin:0;color:var(--mint)}
+.answer p{font-size:1.84cqw;line-height:1.45;margin:.52cqw 0 0;font-weight:580}
+#monitor .slide-footer{font-size:1.06cqw;text-align:left;color:var(--muted);font-weight:500}
+.steps{display:inline-flex;gap:.4cqw;align-items:center;margin-left:.8cqw}
+.steps i{height:.37cqw;width:2.4cqw;border-radius:1cqw;background:#48616c}
+.steps i.active{background:var(--mint)}
+[data-reveal]{transition:opacity .22s ease-out}
+.pending{opacity:0;visibility:hidden}
+@media(prefers-reduced-motion:reduce){[data-reveal]{transition:none}}
+@media print{
+  .deck-nav,.steps{display:none}
+  .slide{overflow:visible;aspect-ratio:auto}
+  #profile,#monitor{display:block!important;position:relative;height:56.25cqw;background:linear-gradient(130deg,#192c39,#152e32)}
+  #monitor{break-before:page}
+  .pending{opacity:1;visibility:visible}
+}
 </style>
 </head>
 <body>
-<main class="slide" aria-labelledby="speaker">
+<main class="slide" aria-label="Toybird Labs プレゼンテーション">
+<div id="profile">
 <div class="inner">
 <header class="top">
 <div class="identity"><div class="eyebrow">自己紹介</div><h1 id="speaker"><img class="toy-logo" width="80" height="80" src="data:image/webp;base64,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" alt=""><span>Toybird Labs <span class="slash">/</span> 飯野昌紀</span></h1></div>
@@ -93,6 +133,52 @@ button{font:inherit;font-size:1.04cqw;color:var(--ink);background:#192d36;border
 <figcaption>Pocket Screen / AI Monitor</figcaption>
 </figure>
 <footer class="slide-footer">使ってみた声も、ちょっとしたお誘いも、大歓迎です！→masaki@toybird.com</footer>
+</div>
+<section id="monitor" aria-labelledby="question" hidden>
+  <button type="button" id="monitor-full" hidden>全画面で表示</button>
+  <div class="eyebrow">Codex や Claude Code を使っていて、こんな経験ありませんか？</div>
+  <h2 id="question">別の作業をしている間、AIの仕事は進んでいる？</h2>
+  <div class="cases">
+    <article class="case">
+      <svg viewBox="0 0 400 90" aria-hidden="true">
+        <path d="M12 56H74" stroke="#a6f0cf" stroke-width="5" stroke-linecap="round"/>
+        <path d="M74 56H388" stroke="currentColor" stroke-dasharray="6 7" stroke-width="4"/>
+        <g fill="#a6f0cf"><circle cx="12" cy="56" r="5"/><circle cx="388" cy="56" r="6" fill="currentColor"/></g>
+        <circle cx="74" cy="56" r="17" fill="currentColor"/>
+        <path d="M70 49V63M78 49V63" stroke="#172934" stroke-width="4"/>
+        <text x="4" y="26">依頼</text><text x="74" y="26" text-anchor="middle">5分後</text>
+        <text x="230" y="31" class="em" text-anchor="middle">25分間、返事待ち</text>
+        <text x="396" y="26" text-anchor="end">30分後</text>
+      </svg>
+      <h3>AIが私の返事を待っていた</h3>
+      <p>30分後に戻ったら、開始5分で<br>「どちらにしますか？」と聞かれていた。</p>
+    </article>
+    <article class="case" data-reveal="2">
+      <svg viewBox="0 0 400 90" aria-hidden="true">
+        <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 31H221" stroke="#a6f0cf" stroke-dasharray="6 7"/><path d="M211 22L221 31 211 40" stroke="#a6f0cf"/>
+          <path d="M12 31H78C123 31 114 72 161 72H221M211 63L221 72 211 81" stroke="currentColor"/>
+        </g>
+        <circle cx="12" cy="31" r="6" fill="currentColor"/><circle cx="78" cy="31" r="6" fill="currentColor"/>
+        <text x="242" y="36">依頼した範囲</text><text class="em" x="242" y="78">実際の作業</text>
+      </svg>
+      <h3>想定と違う方向に進んでいた</h3>
+      <p>ボタンの間隔だけ直してほしかったのに、<br>ログイン画面全体を作り直していた。</p>
+    </article>
+  </div>
+  <div class="answer" data-reveal="3">
+    <img src="/pocket-screen/assets/app-icon.png" alt="" width="112" height="112">
+    <div><h3>Pocket Screen <span class="slash">/</span> AI Monitor</h3>
+      <p>別のアプリで作業しながら、選んだ複数の会話を最前面の小窓で追えます。</p>
+    </div>
+  </div>
+  <footer class="slide-footer">Toybird Labs <span class="slash">/</span> 飯野昌紀 <span class="steps" aria-hidden="true"><i></i><i></i><i></i></span></footer>
+</section>
+<nav class="deck-nav" aria-label="スライド操作" hidden>
+  <button type="button" id="prev" title="戻る（←）" aria-label="戻る"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3l-7 7 7 7"/></svg></button>
+  <span id="number" aria-live="polite">1 / 2</span>
+  <button type="button" id="next" title="進む（→ またはスペース）" aria-label="進む"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></button>
+</nav>
 </main>
 <script>
 const full=document.getElementById('full');
@@ -100,6 +186,48 @@ if(document.fullscreenEnabled && document.documentElement.requestFullscreen){
   full.hidden=false;
   full.addEventListener('click',()=>document.documentElement.requestFullscreen().catch(()=>{full.hidden=true;}));
 }
+
+const monitorFull=document.getElementById('monitor-full');
+monitorFull.hidden=full.hidden;
+monitorFull.addEventListener('click',()=>full.click());
+const deck=document.querySelector('.slide');
+const profile=document.getElementById('profile');
+const monitorPage=document.getElementById('monitor');
+const prev=document.getElementById('prev');
+const next=document.getElementById('next');
+const number=document.getElementById('number');
+const cues=Array.from(document.querySelectorAll('[data-reveal]'));
+const steps=Array.from(document.querySelectorAll('.steps i'));
+let step=0;
+function showStep(value){
+  step=Math.max(0,Math.min(3,value));
+  profile.hidden=step>0;
+  monitorPage.hidden=step===0;
+  for(const cue of cues) cue.classList.toggle('pending',step<Number(cue.dataset.reveal));
+  steps.forEach((dot,i)=>dot.classList.toggle('active',i<step));
+  number.textContent=step===0?'1 / 2':'2 / 2';
+  number.setAttribute('aria-label',step===0?'自己紹介':'AI Monitor、ステップ'+step+'/3');
+  prev.disabled=step===0;
+  next.disabled=step===3;
+}
+function fromHash(){showStep(location.hash==='#ai-monitor'?3:0)}
+fromHash();
+window.addEventListener('hashchange',fromHash);
+document.querySelector('.deck-nav').hidden=false;
+prev.addEventListener('click',()=>showStep(step-1));
+next.addEventListener('click',()=>showStep(step+1));
+deck.addEventListener('click',event=>{
+  if(event.target.closest('a,button,nav')||event.defaultPrevented||window.getSelection()?.toString()) return;
+  showStep(step+1);
+});
+document.addEventListener('keydown',event=>{
+  if(event.altKey||event.ctrlKey||event.metaKey||event.isComposing||event.defaultPrevented) return;
+  if(event.key===' '&&event.target.closest('a,#full,#monitor-full')) return;
+  const delta={ArrowRight:1,PageDown:1,' ':1,ArrowLeft:-1,PageUp:-1,Home:-3,End:3}[event.key];
+  if(typeof delta!=='number') return;
+  event.preventDefault();
+  if(!event.repeat) showStep(step+delta);
+});
 </script>
 </body>
 </html>
