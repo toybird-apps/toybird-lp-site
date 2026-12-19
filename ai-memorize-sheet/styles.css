@@ -2188,3 +2188,23 @@ footer { border-top-color: var(--line); color: var(--muted); }
   .studyplus-flow-step strong { font-size: 15px; }
   .studyplus-flow-step p { font-size: 12px; }
 }
+
+.worksheet-samples {
+  margin-top: 28px;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--panel);
+}
+.worksheet-samples h3 { margin: 0 0 8px; line-height: 1.5; }
+.worksheet-samples p { color: var(--muted); margin: 0 0 12px; }
+.worksheet-samples nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.worksheet-samples a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue-2);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.worksheet-samples a:hover, .worksheet-samples a:focus-visible { color: var(--text); }
