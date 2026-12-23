@@ -1,0 +1,41 @@
+body.blog108 .koe-hero{display:grid;grid-template-columns:1fr 1fr;gap:18px 5%;width:min(1160px,100%);margin:0 auto;padding:24px 36px 34px;align-items:center;background:none;border:0}
+.koe-hero .breadcrumbs{grid-column:1/-1;margin:0;min-width:0}
+.koe-hero .article-heading{display:block;text-align:left;min-width:0;padding:0;margin:0}
+body.blog108 .koe-hero h1{font-size:clamp(29px,3.1vw,44px);letter-spacing:-.035em;line-height:1.42;margin:14px 0;text-wrap:pretty;word-break:auto-phrase}
+.koe-hero .article-deck{font-size:17px;line-height:1.8;margin:0 0 15px}
+.practice{min-width:0;padding:clamp(19px,2.4vw,30px);border-radius:22px;background:linear-gradient(125deg,#102d44,#123d50);color:#fff;box-shadow:0 12px 28px #10374a20;text-align:left;font-size:16px;line-height:1.6}
+.practice [hidden]{display:none!important}
+.practice-label,.practice-cta{display:flex;gap:6px;justify-content:space-between;flex-wrap:wrap}
+.practice-label{color:#9ce6d8;font-size:12px;letter-spacing:.12em;font-weight:700}
+.practice-title{display:block;font-size:clamp(20px,2vw,25px);margin:12px 0}
+.practice button,.practice summary{min-height:44px;border:0;color:white;font:inherit;cursor:pointer;text-align:left}
+.practice summary{padding:10px 0;color:#cbf2ff;font-size:15px}
+.practice button{border-radius:12px;padding:10px 15px}
+.practice .listen{background:#9aefdb;color:#093042;font-weight:700}
+.practice details{padding:0;margin:0;border:0;background:none}
+.practice details p{color:#fff;margin:0 0 14px;font-size:17px;line-height:1.6}
+.practice .answers{display:grid;gap:8px}
+.answers button{background:#ffffff0e;box-shadow:inset 0 0 0 1px #9bbcc4}
+.answers button:hover,.answers button[aria-pressed=true]{background:#31596e}
+.practice :focus-visible{outline:3px solid #ffd88b;outline-offset:3px}
+.practice .feedback:not(:empty){padding-top:12px}
+.practice-cta{margin-top:18px;padding-top:12px;border-top:1px solid #ffffff42;flex-direction:column;gap:0}
+.practice-cta a{display:flex;align-items:center;min-height:44px;color:#a7f7e6!important;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.practice-cta small{font-size:13px;color:#d0e4eb}
+@media(max-width:840px){
+body.blog108 .koe-hero{display:flex;flex-direction:column;align-items:stretch;padding:18px 16px 20px;gap:14px}
+.koe-hero .breadcrumbs,.koe-hero .category{display:none}
+body.blog108 .koe-hero h1{font-size:clamp(23px,5.9vw,30px);margin:0 0 8px}
+.koe-hero .article-deck{font-size:15px;line-height:1.6;margin:0}
+.koe-hero .byline{margin:6px 0 0;gap:6px;font-size:12px}
+.practice{padding:17px;border-radius:16px}
+.practice-title{margin:6px 0 10px}
+.practice .answers button{font-size:15px}
+}
+body.blog108 .practice details summary,body.blog108 .practice details summary::marker{color:#cdf5ff}
+body.blog108 .practice details p{color:#fff}
+.practice .save{display:none}
+@media(max-width:840px){
+.practice button.save{display:block;background:none;color:#cdf5ff;font-size:14px;padding:6px 0;line-height:1.5}
+.practice .saved{font-size:14px;color:#fff}
+}
