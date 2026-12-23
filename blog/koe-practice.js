@@ -10,20 +10,57 @@
     a.addEventListener('auxclick', e => { if(e.button === 1) visit(); });
   });
   const cta = box.querySelector('.practice-cta');
-  if (navigator.clipboard?.writeText) {
+  const link = cta.querySelector('a');
+  // Touch devices only: the Mac layout and behaviour stay as they were.
+  const touch = window.matchMedia?.('(pointer:coarse)').matches === true;
+  const canCopy = Boolean(navigator.clipboard?.writeText);
+  if (canCopy || touch) {
     const save = document.createElement('button');
     save.type = 'button'; save.className = 'save';
-    save.textContent = 'あとでMacで開くためにリンクをコピー';
+    save.textContent = canCopy ? 'あとでMacで開くためにリンクをコピー' : 'Macで開くリンクを表示';
     const saved = document.createElement('span');
     saved.setAttribute('role','status'); saved.className = 'saved';
+    const manual = document.createElement('input');
+    manual.className = 'maclink'; manual.readOnly = true; manual.hidden = true;
+    manual.value = link.href; manual.setAttribute('aria-label','Macで開くリンク');
+    const showLink = lead => {
+      saved.textContent = lead + '下のリンクを長押しして、すべて選択してからコピーしてください。';
+      manual.hidden = false; manual.focus(); manual.setSelectionRange(0,manual.value.length);
+    };
     save.onclick = async () => {
+      if (!canCopy) return showLink('');
       try {
-        await navigator.clipboard.writeText(cta.querySelector('a').href);
+        await navigator.clipboard.writeText(link.href);
+        manual.hidden = true;
         saved.textContent = 'コピーしました。Macで開けるメモに貼り付けてください。';
         report('copy');
-      } catch { saved.textContent = '上のリンクを長押ししてコピーしてください。'; }
+      } catch {
+        if (touch) showLink('コピーできませんでした。');
+        else saved.textContent = '上のリンクを長押ししてコピーしてください。';
+      }
     };
     cta.append(save,saved);
+    if (touch) cta.append(manual);
+    const data = {title:'声サブ（Mac App Store）', url:link.href};
+    let shareable = false;
+    try { shareable = touch && typeof navigator.share === "function" && navigator.canShare?.(data) !== false; } catch {}
+    if (shareable) {
+      const share = document.createElement('button');
+      share.type = 'button'; share.className = 'save share';
+      share.textContent = 'Macで開くために共有';
+      share.onclick = async () => {
+        saved.textContent = ''; manual.hidden = true;
+        try {
+          await navigator.share(data);
+          saved.textContent = '共有先でリンクを確認し、Macで開いてください。';
+          report('share');
+        } catch (e) {
+          // Closing the sheet, or tapping again while it is open, is not an error.
+          if (!['AbortError','InvalidStateError'].includes(e?.name)) showLink('共有できませんでした。');
+        }
+      };
+      save.before(share);
+    }
   }
   const choices = box.querySelector('.answers');
   const buttons = [...choices.children];

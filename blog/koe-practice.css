@@ -38,4 +38,6 @@ body.blog108 .practice details p{color:#fff}
 @media(max-width:840px){
 .practice button.save{display:block;background:none;color:#cdf5ff;font-size:14px;padding:6px 0;line-height:1.5}
 .practice .saved{font-size:14px;color:#fff}
+.practice button.share{background:#9aefdb;color:#093042;font-size:15px;font-weight:700;padding:10px 15px;margin:6px 0}
+.practice .maclink{box-sizing:border-box;width:100%;min-height:44px;margin-top:6px;padding:8px 10px;border:1px solid #9bbcc4;border-radius:8px;background:#fff;color:#093042;font:inherit;font-size:16px}
 }
