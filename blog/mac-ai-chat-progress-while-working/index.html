@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja"><head><!-- Google tag (gtag.js) --><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-MTD9Z8S7QG"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-MTD9Z8S7QG',{content_group:'Toybird Labs Blog',page_type:'article',page_language:'ja',article_id:'mac-ai-chat-progress-while-working'});</script>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>AIに任せた作業、どこまで進んだか見失う</title>
+<meta content="Codexにテスト、Claude Codeに修正の確認を任せて、自分はリリース計画を書く。小窓で何を読み、いつ元のチャットに戻り、点の色と本文が食い違ったら何を確かめるかを、一つの作業に沿って紹介します。" name="description"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/>
+<link href="https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="ja_JP" property="og:locale"/>
+<meta content="Toybird Labs Blog" property="og:site_name"/>
+<meta content="AIに任せた作業、どこまで進んだか見失う" property="og:title"/>
+<meta content="Codexにテスト、Claude Codeに修正の確認を任せて、自分はリリース計画を書く。小窓で何を読み、いつ元のチャットに戻り、点の色と本文が食い違ったら何を確かめるかを、一つの作業に沿って紹介します。" property="og:description"/>
+<meta content="https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/" property="og:url"/>
+<meta content="https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/images/og.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="同期テストの結果を表示したCodexの小窓と、質問を表示したClaude Codeの小窓" property="og:image:alt"/>
+<meta content="2026-12-24" property="article:published_time"/>
+<meta content="2026-12-24" property="article:modified_time"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AIに任せた作業、どこまで進んだか見失う" name="twitter:title"/>
+<meta content="Codexにテスト、Claude Codeに修正の確認を任せて、自分はリリース計画を書く。小窓で何を読み、いつ元のチャットに戻り、点の色と本文が食い違ったら何を確かめるかを、一つの作業に沿って紹介します。" name="twitter:description"/>
+<meta content="https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/images/og.png" name="twitter:image"/>
+<link href="https://lp.toybird.com/blog/assets/toybird-labs-icon.webp" rel="icon"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AIに任せた作業、どこまで進んだか見失う", "url": "https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/", "mainEntityOfPage": "https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/", "inLanguage": "ja", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "image": "https://lp.toybird.com/blog/mac-ai-chat-progress-while-working/images/og.png", "description": "Codexにテスト、Claude Codeに修正の確認を任せて、自分はリリース計画を書く。小窓で何を読み、いつ元のチャットに戻り、点の色と本文が食い違ったら何を確かめるかを、一つの作業に沿って紹介します。", "author": {"@type": "Organization", "name": "Toybird Labs"}}</script>
+<link href="/blog/mac-ai-chat-progress-while-working/article.css?v=20261224-1" rel="stylesheet"/></head><body>
+<a class="skip" href="#article">本文へ移動</a>
+<header class="site-head">
+<a class="brand" href="https://lp.toybird.com/blog/"><img alt="" height="28" src="/blog/assets/toybird-labs-icon.webp" width="28"/>Toybird Labs Blog</a>
+<nav aria-label="サイト"><a href="https://lp.toybird.com/blog/">記事一覧</a><a href="https://lp.toybird.com/pocket-screen/">Pocket Screen</a></nav>
+</header>
+<main><article id="article">
+<h1><span>AIに任せた作業、</span><span>どこまで進んだか見失う</span></h1>
+<p class="date"><time datetime="2026-12-24">2026年12月24日</time>　Toybird Labs</p>
+<p class="lead">2つのAIに作業を任せ、自分はリリース計画を書いています。進み具合を見に行くたびに、書きかけの計画は隠れます。</p>
+<h2 class="first" id="compare">見に行くか、横に置いておくか</h2>
+<p class="tagline"><b class="tag">概念図</b>同じ計画を書いている場面の比較</p>
+<ul class="compare">
+<li><svg viewBox="0 0 200 128" role="img" aria-label="AIのチャットを開いていて、書きかけのリリース計画が後ろに隠れている"><rect x="1" y="1" width="198" height="126" rx="6" fill="#eef2f4" stroke="#8b9aa3"/><rect x="9" y="10" width="120" height="86" fill="#fff" stroke="#44545d"/><rect x="9" y="10" width="120" height="15" fill="#e3e8eb"/><text x="14" y="21.5" fill="#1c2b33">計画</text><path d="M15 35h98" stroke="#a9b4ba" stroke-width="3"/><path d="M15 45h98" stroke="#a9b4ba" stroke-width="3"/><path d="M15 55h58" stroke="#a9b4ba" stroke-width="3"/><path d="M15 65h98" stroke="#a9b4ba" stroke-width="3"/><path d="M15 75h98" stroke="#a9b4ba" stroke-width="3"/><path d="M15 85h58" stroke="#a9b4ba" stroke-width="3"/><rect x="34" y="30" width="157" height="88" fill="#fff" stroke="#44545d"/><rect x="34" y="30" width="157" height="15" fill="#24505f"/><text x="39" y="41.5" fill="#fff">AIのチャット</text><path d="M40 55h132" stroke="#a9b4ba" stroke-width="3"/><path d="M40 65h132" stroke="#a9b4ba" stroke-width="3"/><path d="M40 75h79" stroke="#a9b4ba" stroke-width="3"/><path d="M40 85h132" stroke="#a9b4ba" stroke-width="3"/><path d="M40 95h132" stroke="#a9b4ba" stroke-width="3"/><path d="M40 105h79" stroke="#a9b4ba" stroke-width="3"/></svg><b>チャットを見に行く</b><span>確かめる間、計画が隠れる。開くまで状況が分からない</span></li>
+<li><svg viewBox="0 0 200 128" role="img" aria-label="リリース計画を書く画面の右側に、灰色の点とオレンジの点が付いた2つの小窓が並んでいる"><rect x="1" y="1" width="198" height="126" rx="6" fill="#eef2f4" stroke="#8b9aa3"/><rect x="9" y="10" width="182" height="108" fill="#fff" stroke="#44545d"/><rect x="9" y="10" width="182" height="15" fill="#e3e8eb"/><text x="14" y="21.5" fill="#1c2b33">計画</text><path d="M15 36h74" stroke="#a9b4ba" stroke-width="3"/><path d="M15 47h74" stroke="#a9b4ba" stroke-width="3"/><path d="M15 58h44" stroke="#a9b4ba" stroke-width="3"/><path d="M15 69h74" stroke="#a9b4ba" stroke-width="3"/><path d="M15 80h74" stroke="#a9b4ba" stroke-width="3"/><path d="M15 91h44" stroke="#a9b4ba" stroke-width="3"/><path d="M15 102h74" stroke="#a9b4ba" stroke-width="3"/><rect x="102" y="30" width="84" height="38" fill="#fff" stroke="#44545d"/><rect x="102" y="30" width="84" height="15" fill="#24505f"/><text x="107" y="41.5" fill="#fff">テスト</text><circle cx="177" cy="37.5" r="4.2" fill="#b4b4b4" stroke="#fff"/><path d="M108 55h64" stroke="#a9b4ba" stroke-width="3"/><rect x="102" y="74" width="84" height="38" fill="#fff" stroke="#44545d"/><rect x="102" y="74" width="84" height="15" fill="#24505f"/><text x="107" y="85.5" fill="#fff">下書き</text><circle cx="177" cy="81.5" r="4.2" fill="#f09045" stroke="#fff"/><path d="M108 99h64" stroke="#a9b4ba" stroke-width="3"/></svg><b>会話を小窓に残す</b><span>計画を書きながら、戻る必要があるかを判断できる</span></li>
+</ul>
+<p>この記事では、小窓を出した後の判断を順に追います。何を読むか、いつ元のチャットに戻るか、表示が食い違ったら何を確かめるかです。</p>
+
+<h2 id="scene">例：メモアプリの更新前に、2つの確認を任せる</h2>
+<p>使うのは、この記事を書いているToybird LabsのMacアプリ「Pocket Screen」です。AI Monitorという機能で、選んだAIの会話を小窓に映します。</p>
+<p>初めて出すときは、メニューバーのPocket Screenから「AI Monitor…」を開き、一覧で会話を選んで、プレビューの「小窓で表示」を押します。初回は、会話の保存先フォルダの読み取り許可も求められます。</p>
+<p>小窓に残すのは、<b>結果しだいで計画の書き方が変わる会話</b>です。この例では次の2つを選びました。もう結果を読み終えた会話や、急がない調べ物は残しません。</p>
+<ul class="checks">
+<li><b>Codex：</b>MacとiPhoneの同期テスト</li>
+<li><b>Claude Code：</b>書きかけの下書きが消えないかの確認</li>
+</ul>
+<div class="scene">
+<div><span class="label"><b class="tag">説明用</b>自分が書いている計画</span>
+<div class="plan"><h3>リリース計画 1.2</h3><dl>
+<dt>同期テスト</dt><dd>☑ MacとiPhone</dd><dd>☐ オフラインでの編集</dd>
+<dt>下書きの保存</dt><dd>☑ アプリを再起動</dd><dd>☐ 機内モードで確認</dd>
+<dt>更新内容</dt><dd class="cursor">☐ 変更点をまとめる（作業中）</dd></dl></div></div>
+<div class="panes">
+<span class="label" style="margin-bottom:-6px"><b class="tag real">アプリの画面</b>横に置いた2つの小窓</span>
+<a class="zoom pane" data-start="0" data-width="820" href="images/codex-sync-test.webp"><span class="shot"><img alt="Codexの小窓。点は灰色。12件中10件が成功し、残りの2件は接続が切れたときの動作を確認中、と書かれている" height="406" src="images/codex-sync-test.webp" width="820"/><span class="mark" style="left:61.6%;top:2.4%;width:5.6%;height:11%"><i>1</i></span><span class="mark" style="left:2%;top:49%;width:72%;height:36%"><i class="end">2</i></span></span><span class="hint">画像を大きく見る</span></a>
+<a class="zoom pane" data-start="0" data-width="820" href="images/claude-code-draft.webp"><span class="shot"><img alt="Claude Codeの小窓。点はオレンジ。オフラインでの保存も確認しますか、という質問と、オフラインでも確認、ここで終了の2つの選択肢が表示されている" height="484" src="images/claude-code-draft.webp" width="820"/><span class="mark" style="left:61.6%;top:2%;width:5.6%;height:9.4%"><i>3</i></span><span class="mark" style="left:2.6%;top:51.5%;width:60%;height:42%"><i class="end">4</i></span></span><span class="hint">画像を大きく見る</span></a>
+</div></div>
+<ol class="look">
+<li><i class="num">1</i><span><b>点は灰色。</b>この例では、Codexの作業が実行中と記録されています。</span></li>
+<li><i class="num">2</i><span><b>10件が成功、残り2件は確認中。</b>終わった分と、まだの分が分かります。</span></li>
+<li><i class="num">3</i><span><b>点はオレンジ。</b>この例では、Claude Codeが質問への答えを待っています。</span></li>
+<li><i class="num">4</i><span><b>質問と選択肢。</b>オフラインでの保存も確認するかを聞いています。</span></li>
+</ol>
+<p class="note">会話と計画は架空です。小窓は、検証版のPocket Screen 2.5.0（ビルド49）で描画しました。App Storeの配信版とは、見た目や動作が一部異なる場合があります。赤い枠と番号は説明用に加えました。</p>
+
+<h2 id="judge"><span class="key">2つの本文を読んで、</span><span class="key">「待つ」か「戻る」かを決める</span></h2>
+<p>決め手は本文です。こちらへの質問がなければ待ち、質問があれば戻ります。点の色は、この検証例での見え方として添えました。同じ色でも、いつも同じ判断になるわけではありません。</p>
+<div class="judge">
+<section><h3>Codex：同期テスト</h3><dl>
+<div><dt>本文</dt><dd>残り2件を確認中。こちらへの質問はない</dd></div>
+<div><dt>点の色（この例）</dt><dd><span class="dot gray"></span>灰色</dd></div>
+<div class="answer"><dt>判断</dt><dd>待つ。計画を書き続ける</dd></div>
+<div><dt>計画に書くこと</dt><dd>「MacとiPhone」は確認済み。「オフラインでの編集」は、残り2件の結果が出るまで空けておく</dd></div>
+</dl></section>
+<section><h3>Claude Code：下書き</h3><dl>
+<div><dt>本文</dt><dd>オフラインでの保存も確認するか、質問がある</dd></div>
+<div><dt>点の色（この例）</dt><dd><span class="dot orange"></span>オレンジ</dd></div>
+<div class="answer"><dt>判断</dt><dd>戻る。元のチャットで答える</dd></div>
+<div><dt>答え</dt><dd>計画に「機内モードで確認」が残っているので、「オフラインでも確認」を選ぶ</dd></div>
+</dl></section>
+</div>
+<p>計画に未確認の項目を書いておくと、AIの質問にどう答えるかも計画から決められます。</p>
+
+<h2 id="return">戻るのは答えるときだけ</h2>
+<p>小窓は読むためのものです。選択肢が見えていても、<b>小窓からは回答も指示もできません</b>。元のチャットに移るときは、まず左上のアイコンを使います。</p>
+<p class="label"><b class="tag real">アプリの画面</b>小窓の上端を切り出したもの</p>
+<figure class="header-shot">
+<a class="zoom" data-start="0" data-width="820" href="images/window-header.webp"><span class="shot"><img alt="Claude Codeの小窓の上端。左から、アイコン、会話名、オレンジの点、チャットボタン、下向き矢印のボタンが並ぶ" height="64" src="images/window-header.webp" width="820"/><span class="mark" style="left:2.6%;top:10%;width:5.2%;height:80%"><i>A</i></span><span class="mark" style="left:61.6%;top:14%;width:5.6%;height:72%"><i>B</i></span><span class="mark" style="left:84%;top:6%;width:6.2%;height:88%"><i>C</i></span></span><span class="hint">画像を大きく見る</span></a>
+</figure>
+<ol class="parts">
+<li><i class="num">A</i><span><b>AIのアイコン</b>押すと、元のチャットをアプリで開く</span></li>
+<li><i class="num">B</i><span><b>状態の点</b>実行中、操作待ちなどを色で示す</span></li>
+<li><i class="num">C</i><span><b>下向きの矢印</b>最新の発言へ移動し、自動で追う</span></li>
+</ol>
+<ol class="steps">
+<li>小窓の左上にあるアイコン（A）を押し、元のチャットを開きます。</li>
+<li>会話名と質問が、小窓で読んだものと同じかを確かめます。</li>
+<li>元のチャットで「オフラインでも確認」と答えます。</li>
+<li>計画に戻り、続きを書きます。小窓はそのまま残しておきます。</li>
+</ol>
+<p>アイコンから移動できるのは、CodexとClaude Codeの会話です。追加の読み取り許可を求められることや、対応するチャットを確認できずに開けないこともあります。そのときは元のアプリを自分で開き、会話名で探してください。</p>
+
+<h2 id="mismatch">点の色と本文が<span class="key">食い違ったら、</span><span class="key">3つを順に確かめる</span></h2>
+<p>点の色は、Macに保存された会話の記録から判定しています。AIの画面をそのまま映しているわけではないので、遅れたり、記録に残らない承認待ちを拾えなかったりします。次の表は、検証版での色の割り当てです。</p>
+<table class="colors"><thead><tr><th scope="col">点の色</th><th scope="col">意味</th><th scope="col">思い込みやすいこと</th></tr></thead><tbody>
+<tr><th scope="row"><span class="dot gray"></span>灰色</th><td>実行中。中断や状態不明も灰色系</td><td>順調とは限らない。承認待ちが含まれることもある</td></tr>
+<tr><th scope="row"><span class="dot orange"></span>オレンジ</th><td>人の操作が必要</td><td>答えた直後は、まだ残っていることがある</td></tr>
+<tr><th scope="row"><span class="dot blue"></span>青</th><td>応答が終わった、または待機中</td><td>頼んだ作業が全部終わったとは限らない</td></tr>
+<tr><th scope="row"><span class="dot red"></span>赤</th><td>エラー</td><td>どこで止まったかは本文で確かめる</td></tr>
+</tbody></table>
+<h3>1　<span class="key">古い発言を見ていないか、</span>矢印を見る</h3>
+<p>途中までさかのぼって読むと、小窓は最新の発言を追わなくなります。その間も点の色は変わるので、本文だけが古く見えることがあります。矢印（C）が塗りつぶされていなければ、押して最新へ戻します。</p>
+<div class="arrows">
+<figure><span class="shot"><img alt="青く塗りつぶされた下向き矢印" height="64" src="images/following-latest.webp" width="260"/></span><figcaption><b>青い塗りつぶし</b><br/>最新の発言を追っている</figcaption></figure>
+<figure><span class="shot"><img alt="灰色の線だけの下向き矢印" height="64" src="images/reading-earlier.webp" width="260"/></span><figcaption><b>灰色の線だけ</b><br/>前の発言を読んでいる</figcaption></figure>
+</div>
+<p class="note">検証版の小窓の右上を切り出したもの。黒いのは暗い配色で表示しているためで、見るのは矢印の形です。</p>
+<h3>2　いつの記録か、更新時刻を見る</h3>
+<p>左上のアイコン（A）にポインタを重ねると、点の意味を表す言葉と、会話の記録が更新された時刻が出ます。時刻が古ければ、色も本文もその時点のものとして読みます。</p>
+<h3>3　それでも合わなければ、元のチャットを正とする</h3>
+<p>急ぐ作業や大事な承認は、小窓だけで決めずに元のチャットで確かめます。この例なら、次のように判断します。</p>
+<dl class="cases">
+<div><dt>灰色のまま、本文が<span class="key">「残り2件」から変わらない</span></dt><dd>時間のかかるテストか、記録に出ない承認待ちかは、小窓では区別できません。元のチャットを開き、許可を求める表示がないかを見ます。</dd></div>
+<div><dt>答えたのに、オレンジのまま</dt><dd>元のチャットで作業が再開していれば、答え直しません。小窓の更新を待ちます。</dd></div>
+<div><dt>青になったが、<span class="key">12件すべての結果がない</span></dt><dd>計画にはまだチェックを付けません。元のチャットで、残り2件をどうしたかを確かめます。</dd></div>
+</dl>
+
+<h2 id="finish"><span class="key">計画にチェックを付けるのは、</span><span class="key">本文を読んでから</span></h2>
+<p>色は「見に行くきっかけ」、本文は「計画に書く根拠」と分けておくと、早とちりを防げます。この例では、次の内容を読めたら計画を更新します。</p>
+<ul class="checks">
+<li><b>オフラインでの編集：</b>同期テスト12件すべての結果と、失敗があればその内容</li>
+<li><b>機内モードで確認：</b>オフラインで保存した下書きが、開き直しても残っていたか</li>
+</ul>
+<p>両方にチェックが付いたら小窓を閉じ、「変更点をまとめる」を仕上げます。</p>
+
+<h2 id="limits">向いている会話と、別の方法がよい会話</h2>
+<dl class="cases">
+<div><dt>CodexとClaude Code</dt><dd>会話の本文に加えて、状態の点が出ます。この記事の読み方が使えます。</dd></div>
+<div><dt>ChatGPT WorkとClaudeのチャット</dt><dd>表示できるのは一部の会話です。状態の点は出ず、更新が遅れたり、反映されなかったりします。</dd></div>
+<div><dt>AI Monitorで表示できない会話</dt><dd>元のウィンドウをそのまま小窓に映す「Window PiP」を使います。こちらは画面収録の許可が必要です。</dd></div>
+</dl>
+<p>会話が多いときは、AI Monitorの一覧をタイトルかプロジェクト名で検索できます。本文の言葉では探せないので、「同期テスト」「下書き」のように、任せた作業が分かる名前にしておくと見つけやすくなります。</p>
+<h3>更新の遅れを1回測った結果</h3>
+<p>Claudeの通常のチャットで試したところ、回答を作っている間、小窓には本文が出ませんでした。元の画面で完了を確認してから約4秒後に見ると、全文が表示されていました。Pocket Screen 2.4.0で1回だけ確かめた結果で、いつも同じ速さになるという意味ではありません。</p>
+
+<section aria-labelledby="next" class="next">
+<h2 id="next">まず、<span class="key">いま待っている会話を</span><span class="key">1つ小窓に出す</span></h2>
+<p>次にAIへ作業を任せたら、終わるのを待っている会話を1つだけ小窓に出し、自分の作業を続けてみてください。AIの作業が短く、待つ間に別のことをしないなら、チャットを開いたままで十分です。</p>
+<p>Pocket Screenの無料版は、小窓2つまで、1回10分まで、何度でも使えます。時間制限なしで使える有料版もあります。macOS 14以降に対応しています。</p>
+<p><a href="https://apps.apple.com/jp/app/id6788211562">Pocket ScreenをMac App Storeで見る</a></p>
+<p class="note">小窓の出し方や、2つ並べる基本の操作は<a href="https://note.com/behavalytics/n/naf1931fa8696">AI Monitorを紹介したnote</a>に、対応する会話と更新の説明は<a href="https://labs.toybird.com/apps/pocket-screen/support.html">公式サポート（英語）</a>にあります。</p>
+</section>
+</article></main>
+<footer class="site-foot"><span>Toybird Labs</span><a href="https://lp.toybird.com/blog/">記事一覧</a></footer>
+<dialog aria-label="拡大画像" class="viewer"><div class="viewer-bar"><span><span class="pan">横に動かして見られます</span></span><button type="button">閉じる</button></div><div class="viewer-scroll" tabindex="0"><span></span></div></dialog>
+<script>
+(()=>{const d=document.querySelector('.viewer');if(!d||!d.showModal)return;const s=d.querySelector('.viewer-scroll'),b=s.firstElementChild;
+document.querySelectorAll('.zoom').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+const i=new Image();i.src=a.href;i.alt=a.querySelector('img').alt;b.style.width=a.dataset.width+'px';b.replaceChildren(i);
+a.querySelectorAll('.mark').forEach(m=>b.append(m.cloneNode(true)));
+d.showModal();const go=()=>{s.scrollLeft=a.dataset.width*a.dataset.start};i.complete?go():i.onload=go}));
+d.querySelector('button').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})})();
+</script>
+</body></html>
